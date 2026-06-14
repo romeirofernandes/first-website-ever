@@ -1,0 +1,25 @@
+.logo {
+    width: 50px; /* Adjust size as needed */
+    height: 50px; /* Adjust size as needed */
+    border-radius: 50%; /* Makes the image circular */
+    object-fit: cover; /* Ensures the image covers the circle properly */
+    display: inline-block;
+    vertical-align: middle; /* Aligns the image vertically with the text */
+}
+
+a {
+    display: flex;
+    align-items: center;
+}
+
+.text-xl {
+    margin-left: 10px; /* Adjust spacing between image and text */
+}
+
+body {
+    background: linear-gradient(180.2deg, rgb(30, 33, 48) 6.8%, rgb(74, 98, 110) 131%);
+    color: #ffffff !important; /* White text color */
+}
+
+
+
